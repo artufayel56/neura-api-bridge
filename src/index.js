@@ -1,5 +1,6 @@
 const ALLOWED_ORIGINS = [
-  "https://neura-global-platform.atufayelahmed56.workers.dev"
+  "https://neura-global-platform.atufayelahmed56.workers.dev",
+  "https://neura-global-platform-preview.atufayelahmed56.workers.dev"
 ];
 
 const ROUTES = {
