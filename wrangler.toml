@@ -1,0 +1,7 @@
+name = "neura-api-bridge"
+main = "src/index.js"
+compatibility_date = "2026-12-26"
+workers_dev = true
+
+[vars]
+XANO_BASE = "https://x8ki-letl-twmt.n7.xano.io/api:CfqShjFq"
