@@ -1,4 +1,4 @@
-name = "neura-api-bridge"
+name = "neura-api-bridge-preview"
 main = "src/index.js"
 compatibility_date = "2026-12-26"
 workers_dev = true
